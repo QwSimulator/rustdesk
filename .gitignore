@@ -56,3 +56,11 @@ vcpkg_installed
 flutter/lib/generated_plugin_registrant.dart
 libsciter.dylib
 flutter/web/
+
+# Java rewrite module sources use package path com/rustdesk.
+!java-rewrite/
+!java-rewrite/**
+java-rewrite/.DS_Store
+java-rewrite/build/
+java-rewrite/target/
+java-rewrite/lan-evidence/
